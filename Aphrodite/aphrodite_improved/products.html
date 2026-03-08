@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produits – Aphrodite Cosmetics</title>
+  <link rel="icon" href="./hi.png">
+  <link rel="stylesheet" href="./aphro.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<header>
+  <div class="header-container">
+    <div class="logo">
+      <img src="./image.png" alt="Aphrodite Cosmetics">
+      <span>Aphrodite Cosmetics</span>
+    </div>
+    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu"><i class="fas fa-bars"></i></button>
+    <nav id="navMenu">
+      <input type="text" id="searchInput" placeholder="Rechercher..." aria-label="Recherche">
+      <a href="./home.html">Accueil</a>
+      <a href="./about.html">À propos</a>
+      <a href="./products.html" class="active">Produits</a>
+            <a href="./contact.html">Contact</a>
+      <div class="nav-icons">
+        <a href="./products.html" class="icon-link"><i class="fa-solid fa-bag-shopping"></i></a>
+        <a href="./contact.html" class="icon-link"><i class="fa-regular fa-envelope"></i></a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="products-page" id="products">
+  <span class="section-label">Collection complète</span>
+  <h2 class="section-title fade-in">Nos produits</h2>
+  <p class="section-subtitle" >Cliquez sur un produit pour voir les détails <a href="#selection-guide" class="text-link">ou consultez notre guide de sélection</a>.</p>
+
+  <div class="product-categories fade-in delay-1">
+    <button class="category-btn active" data-category="all">Tous</button>
+    <button class="category-btn" data-category="perfumes">Dupes Parfums</button>
+    <button class="category-btn" data-category="lotions">Lotions Corps</button>
+    <button class="category-btn" data-category="scrubs">Gommages Corps</button>
+  </div>
+
+  <div class="products-grid" id="productsGrid">
+
+    <h3 class="category-title" data-category-header="perfumes">Dupes Parfums</h3>
+
+    <div class="product-card fade-in" data-category="perfumes"
+      onclick="goToDetail('Mystéria Nuit Ombrée','Notre version de l\'iconique Maison Francis Kurkdjian Baccarat Rouge — opulente, lumineuse, inoubliable.','45','2f515a95-7c86-4836-ab8c-45a2fcf48412.jpeg','perfumes','bestseller',['Tenue longue durée','Testé dermatologiquement','Sans parabènes & cruelty-free','Inspiré Baccarat Rouge 540'])">
+      <div class="product-badge">Bestseller</div>
+      <img src="./p1.png" alt="Mystéria Nuit Ombrée" loading="lazy">
+      <div class="product-info">
+        <h3 class="product-title">Mystéria Nuit Ombrée<br><small style="font-size:.82rem;font-weight:300;">Eau de Parfum – 100 mL</small></h3>
+        <p class="product-desc">Notre hommage au Baccarat Rouge — accord ambré floral inoubliable.</p>
+        <div class="product-footer">
+          <div class="price">45</div>
+          <button class="add-to-cart" onclick="event.stopPropagation()">Ajouter</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card fade-in delay-1" data-category="perfumes"
+      onclick="goToDetail('Black Orchid Dupe','Mystérieux mélange de truffe, orchidée noire et épices — notre hommage au Tom Ford Black Orchid.','50','3d23ac1a-73a3-4fb9-8ae2-2ea89f6f9294.jpeg','perfumes','new',['Accord boisé & épicé','Tenue 8-10 heures','Sans parabènes','Inspiré Tom Ford Black Orchid'])">
+      <div class="product-badge new-badge">Nouveau</div>
+      <img src="./p2.png" alt="Black Orchid Dupe" loading="lazy">
+      <div class="product-info">
+        <h3 class="product-title">Black Orchid Dupe</h3>
+        <p class="product-desc">Truffe noire, orchidée & épices chaudes — mystérieux et envoûtant.</p>
+        <div class="product-footer">
+          <div class="price">50</div>
+          <button class="add-to-cart" onclick="event.stopPropagation()">Ajouter</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card fade-in delay-2" data-category="perfumes"
+      onclick="goToDetail('Rosée Céleste','Floral délicat inspiré de Chanel Chance Eau Tendre — frais, léger, féminin.','42','574e2e02-4aaa-40f0-aec4-9382f5f0e3de.jpeg','perfumes','',['Notes florales fraîches','Tenue modérée','Sans parabènes','Inspiré Chanel Chance'])">
+      <img src="./p3.png" alt="Rosée Céleste" loading="lazy">
+      <div class="product-info">
+        <h3 class="product-title">Rosée Céleste</h3>
+        <p class="product-desc">Floral frais et délicat — inspiré de Chanel Chance Eau Tendre.</p>
+        <div class="product-footer">
+          <div class="price">42</div>
+          <button class="add-to-cart" onclick="event.stopPropagation()">Ajouter</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card fade-in delay-3" data-category="perfumes"
+      onclick="goToDetail('Aqua d\'Eros','Accord aquatique boisé, inspiré d\'Acqua di Gio — frais, masculin, signature.','48','79c5da9c-2e37-4224-8905-4d4f4f961f15.jpeg','perfumes','',['Notes aquatiques & boisées','Tenue longue durée','Sans parabènes','Inspiré Acqua di Gio'])">
+      <img src="./p4.png" alt="Aqua d'Eros" loading="lazy">
+      <div class="product-info">
+        <h3 class="product-title">Aqua d'Eros</h3>
+        <p class="product-desc">Aquatique & boisé — notre version d'Acqua di Gio.</p>
+        <div class="product-footer">
+          <div class="price">48</div>
+          <button class="add-to-cart" onclick="event.stopPropagation()">Ajouter</button>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="category-title" data-category-header="lotions">Lotions Corps</h3>
+
+    <div class="product-card fade-in" data-category="lotions"
+      onclick="goToDetail('Lotion Corps Vanille','Crème vanillée au beurre de karité — hydratation intense 24h, peau de velours.','35','79ba0cb4-df7b-4615-b9c4-ae88e00488a0.jpeg','lotions','',['Hydratation 24h','Beurre de karité bio','Sans parabènes & cruelty-free','Texture fondante non grasse'])">
+      <img src="./L1.png" alt="Lotion Vanille" loading="lazy">
+      <div class="product-info">
+        <h3 class="product-title">Lotion Corps Vanille</h3>
+        <p class="product-desc">Beurre de karité & vanille douce — hydratation 24h.</p>
+        <div class="product-footer">
+          <div class="price">35</div>
+          <button class="add-to-cart" onclick="event.stopPropagation()">Ajouter</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card fade-in delay-1" data-category="lotions"
+      onclick="goToDetail('Lotion Corps Rose','Lotion à la rose et huile d\'argan — peau lumineuse, hydratée et fleurie.','38','7f619d3c-f9d5-48a5-a369-6450970fbb46.jpeg','lotions','',['Huile d\'argan pure','Extrait de rose','Peau lumineuse','Absorbe vite, sans résidu'])">
+      <img src="./L2.png" alt="Lotion Rose" loading="lazy">
+      <div class="product-info">
+        <h3 class="product-title">Lotion Corps Rose</h3>
+        <p class="product-desc">Huile d'argan & extrait de rose — peau lumineuse et hydratée.</p>
+        <div class="product-footer">
+          <div class="price">38</div>
+          <button class="add-to-cart" onclick="event.stopPropagation()">Ajouter</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card fade-in delay-2" data-category="lotions"
+      onclick="goToDetail('Lait Corps Coco & Jasmin','Lait corps léger au lait de coco et fleurs de jasmin — effet peau soyeuse instantané.','33','hayaaha.webp','lotions','',['Lait de coco nourrissant','Fleurs de jasmin','Absorption rapide','Parfum subtil et frais'])">
+      <img src="./L3.png" alt="Lait Coco Jasmin" loading="lazy">
+      <div class="product-info">
+        <h3 class="product-title">Lait Corps Coco & Jasmin</h3>
+        <p class="product-desc">Lait de coco & jasmin — légèreté et douceur instantanée.</p>
+        <div class="product-footer">
+          <div class="price">33</div>
+          <button class="add-to-cart" onclick="event.stopPropagation()">Ajouter</button>
+        </div>
+      </div>
+    </div>
+    <div class="product-card fade-in delay-3" data-category="lotions"
+    onclick="goToDetail('Lotion Corps Amande','Lotion riche à l’huile d’amande douce — nourrit et adoucit la peau intensément.','36', 'lotion-amande.jpg','lotions','', ['Huile d\'amande douce','Peau nourrie & douce','Texture légère','Sans parabènes' ])">
+
+    <img src="./L4.png" alt="Lotion Amande" loading="lazy">
+
+    <div class="product-info">
+
+      <h3 class="product-title">
+        Lotion Corps Amande
+      </h3>
+
+      <p class="product-desc">
+        Huile d'amande douce — peau nourrie et soyeuse.
+      </p>
+
+      <div class="product-footer">
+
+        <div class="price">
+          36
+        </div>
+
+        <button class="add-to-cart" onclick="event.stopPropagation()">
+          Ajouter
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+    
+    <h3 class="category-title" data-category-header="scrubs">Gommages Corps</h3>
+
+    <div class="product-card fade-in" data-category="scrubs"
+      onclick="goToDetail('Gommage Corps Café','Gommage exfoliant au marc de café et huile de coco — peau de velours et éclat retrouvé.','40','lala.webp','scrubs','',['Marc de café naturel','Huile de coco bio','Élimine les cellules mortes','Peau lisse & lumineuse'])">
+      <img src="./g1.png" alt="Gommage Café" loading="lazy">
+      <div class="product-info">
+        <h3 class="product-title">Gommage Corps Café</h3>
+        <p class="product-desc">Marc de café & huile de coco — peau lisse comme de la soie.</p>
+        <div class="product-footer">
+          <div class="price">40</div>
+          <button class="add-to-cart" onclick="event.stopPropagation()">Ajouter</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card fade-in delay-1" data-category="scrubs"
+      onclick="goToDetail('Gommage Sucre & Miel','Gommage doux au sucre brun et miel — exfoliation douce et peau nourrie.','36','AdobeStock_386316827.webp','scrubs','',['Sucre brun naturel','Miel nourrissant','Gommage doux adapté peaux sensibles','Hydrate en exfoliant'])">
+      <img src="./g2.png" alt="Gommage Sucre Miel" loading="lazy">
+      <div class="product-info">
+        <h3 class="product-title">Gommage Sucre & Miel</h3>
+        <p class="product-desc">Sucre brun & miel — exfoliation douce, peau nourrie.</p>
+        <div class="product-footer">
+          <div class="price">36</div>
+          <button class="add-to-cart" onclick="event.stopPropagation()">Ajouter</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card fade-in delay-2" data-category="scrubs"
+    onclick="goToDetail(
+      'Gommage Fruits Rouges',
+      'Gommage exfoliant aux extraits de fraise et framboise — éclat naturel et parfum gourmand.',
+      '38',
+      'gommage-fruits.jpg',
+      'scrubs',
+      '',
+      [
+        'Extraits de fruits rouges',
+        'Peau lumineuse',
+        'Gommage naturel',
+        'Parfum gourmand'
+      ])">
+
+    <img src="./g3.png" alt="Gommage Fruits Rouges" loading="lazy">
+
+    <div class="product-info">
+
+      <h3 class="product-title">
+        Gommage Fruits Rouges
+      </h3>
+
+      <p class="product-desc">
+        Fraise & framboise — éclat naturel et peau douce.
+      </p>
+
+      <div class="product-footer">
+
+        <div class="price">
+          38
+        </div>
+
+        <button class="add-to-cart" onclick="event.stopPropagation()">
+          Ajouter
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+  <div class="product-card fade-in delay-3" data-category="scrubs"
+  onclick="goToDetail(
+    'Gommage Vanille & Sucre',
+    'Gommage au sucre et extrait de vanille — exfoliation douce et parfum chaleureux.',
+    '37',
+    'gommage-vanille.jpg',
+    'scrubs',
+    '',
+    [
+      'Sucre naturel',
+      'Extrait de vanille',
+      'Peau lisse',
+      'Texture fondante'
+    ])">
+
+  <img src="./g4.png" alt="Gommage Vanille" loading="lazy">
+
+  <div class="product-info">
+
+    <h3 class="product-title">
+      Gommage Vanille & Sucre
+    </h3>
+
+    <p class="product-desc">
+      Vanille & sucre — exfoliation douce et parfum chaud.
+    </p>
+
+    <div class="product-footer">
+
+      <div class="price">
+        37
+      </div>
+
+      <button class="add-to-cart" onclick="event.stopPropagation()">
+        Ajouter
+      </button>
+
+    </div>
+
+  </div>
+
+</div>
+
+  </div>
+</div>
+  <section class="selection-guide fade-in" id="selection-guide">
+    <h4 class="section-title" >Guide de sélection</h4>
+    <h5 class="micro-heading">Choisir selon l'usage, la texture et l'intensité</h5>
+    
+    <table class="product-table">
+      <caption>Comparatif rapide de la collection Aphrodite</caption>
+      <tr>
+        <th rowspan="2">Catégorie</th>
+        <th colspan="2">Profil</th>
+        <th rowspan="2">Prix moyen</th>
+      </tr>
+      <tr>
+        <th>Pour qui ?</th>
+        <th>Atout principal</th>
+      </tr>
+      <tr>
+        <td>Dupes Parfums</td>
+        <td>Celles et ceux qui recherchent une signature olfactive</td>
+        <td><b>Tenue</b> élégante et sillage <i>raffiné</i></td>
+        <td>42–50 TND</td>
+      </tr>
+      <tr>
+        <td>Lotions Corps</td>
+        <td>Peaux sèches ou rituels quotidiens</td>
+        <td><u>Hydratation</u> et toucher soyeux</td>
+        <td>33–38 TND</td>
+      </tr>
+      <tr>
+        <td>Gommages Corps</td>
+        <td>Préparation de la peau avant parfum ou soin</td>
+        <td>Texture lissante et éclat immédiat</td>
+        <td>36–40 TND</td>
+      </tr>
+    </table>
+    <h6 class="micro-note">Besoin d'une recommandation personnalisée ? <a href="mailto:info@aphroditecosmetics.tn">Écrivez-nous</a>.</h6>
+  </section>
+
+</main>
+
+
+<script>
+function goToDetail(name, desc, price, image, category, badge, highlights) {
+  sessionStorage.setItem('product', JSON.stringify({name, desc, price, image, category, badge, highlights}));
+  window.location.href = './product-detail.html';
+}
+</script>
+<script src="./aphro.js"></script>
+<div id="footer"></div>
+
+<script>
+fetch("footer.html")
+.then(res => res.text())
+.then(data => {
+document.getElementById("footer").innerHTML = data;
+});
+</script>
+</body>
+
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us | Aphrodite Cosmetique</title>
+  <link rel="stylesheet" href="./aphro.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <div class="logo">
+        <img src="./image.png" alt="Aphrodite Logo" class="ameni" width="80" />
+        <span>Aphrodite Cosmetique</span>
+      </div>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation">
+        <i class="fas fa-bars"></i>
+      </button>
+      <!-- Added id so your toggle JS (if any) can target it -->
+      <nav id="navMenu">
+        <input type="text" id="searchInput" placeholder="Search products..." aria-label="Search" />
+        <a href="./home.html">Home</a>
+        <a href="./about.html">About</a>
+        <a href="./products.html">Products</a>
+                <a href="contact.html" class="active">Contact</a>
+      
+        <div class="nav-icons" aria-label="Quick actions">
+          <a href="./products.html" class="icon-link" aria-label="Products"><i class="fa-solid fa-bag-shopping"></i></a>
+          <a href="./contact.html" class="icon-link" aria-label="Contact"><i class="fa-regular fa-envelope"></i></a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact-section">
+      <h2 class="section-title" id="top-contact">Contact Us</h2>
+      <h5 class="micro-heading">We answer with care and as quickly as possible</h5>
+      <p class="section-description">
+        Have questions or need help? Get in touch with us anytime.<br><b>Customer care</b> with a warm, <i>personal</i> and <u>fast</u> approach.
+      </p>
+
+      <div class="contact-container">
+        <div class="contact-info">
+          <h3>Contact Information</h3>
+          <ul>
+            <li><i class="fas fa-map-marker-alt"></i> Tunis,<br>Tunisia</li>
+            <li><i class="fas fa-phone-alt"></i> +216 XX XXX XXX</li>
+            <li><i class="fas fa-envelope"></i> <a href="mailto:info@aphroditecosmetics.tn">info@aphroditecosmetics.tn</a></li>
+          </ul>
+          <h6 class="micro-note">Customer care hours: Monday to Saturday, 9:00 to 18:00.</h6>
+
+          <h3>Follow Us</h3>
+          <div class="social-links">
+            <a href="https://facebook.com/profile.php?id=61568959894876" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="#" target="_blank"><i class="fab fa-whatsapp"></i></a>
+          </div>
+
+          <div class="map">
+            <iframe
+              src="https://www.google.com/maps?q=Tunis,+Tunisia&output=embed"
+              width="100%"
+              height="200"
+              frameborder="0"
+              style="border:0;"
+              allowfullscreen=""
+              aria-hidden="false"
+              tabindex="0"
+            ></iframe>
+          </div>
+        </div>
+
+        <div class="contact-form">
+          <h3>Send Us a Message</h3>
+
+          <!-- IMPORTANT: Replace action with your Formspree endpoint -->
+          <form id="contactForm" action="https://formspree.io/f/YOUR-ENDPOINT-HERE" method="POST">
+            <input type="text" name="name" placeholder="Your Name" required />
+            <input type="email" name="email" placeholder="Your Email" required />
+            <input type="text" name="subject" placeholder="Subject" />
+            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+
+            <!-- Honeypot to reduce spam (hidden from real users) -->
+            <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
+
+            <!-- Optional: customize the subject line you receive -->
+            <input type="hidden" name="_subject" value="New message from Aphrodite Cosmetique" />
+
+            <button type="submit" class="btn">Send Message</button>
+            <p class="form-response" id="formResponse" aria-live="polite"></p>
+            <p class="back-top-link"><a href="#top-contact">Back to top</a></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // Submit to Formspree and show a message without leaving the page
+    document.getElementById("contactForm").addEventListener("submit", async function (e) {
+      e.preventDefault();
+      const form = e.target;
+      const responseEl = document.getElementById("formResponse");
+      const formData = new FormData(form);
+
+      // Optional: disable button while sending
+      const btn = form.querySelector('button[type="submit"]');
+      btn.disabled = true;
+      responseEl.textContent = "Sending...";
+
+      try {
+        const res = await fetch(form.action, {
+          method: "POST",
+          body: formData,
+          headers: { "Accept": "application/json" }
+        });
+
+        if (res.ok) {
+          responseEl.textContent = "Thank you! Your message has been sent.";
+          responseEl.style.color = "#2e7d32";
+          form.reset();
+        } else {
+          responseEl.textContent = "Oops, something went wrong. Please try again.";
+          responseEl.style.color = "#b00020";
+        }
+      } catch {
+        responseEl.textContent = "Network error. Please try again.";
+        responseEl.style.color = "#b00020";
+      } finally {
+        btn.disabled = false;
+      }
+    });
+  </script>
+  <script src="./aphro.js"></script>
+  <div id="footer"></div>
+
+  <script>
+  fetch("footer.html")
+  .then(res => res.text())
+  .then(data => {
+  document.getElementById("footer").innerHTML = data;
+  });
+  </script>
+</body>
+</html>
+

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aphrodite Cosmetics – Parfums & Soins de Luxe</title>
+  <meta name="description" content="Dupes de parfums de luxe, lotions et gommages corps à prix accessible. Fabriqués avec amour en Tunisie.">
+  <link rel="icon" href="./hi.png">
+  <link rel="stylesheet" href="./aphro.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+  <div class="header-container">
+    <div class="logo">
+      <img src="./image.png" alt="Aphrodite Cosmetics">
+      <span>Aphrodite Cosmetics</span>
+    </div>
+    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu" aria-expanded="false">
+      <i class="fas fa-bars"></i>
+    </button>
+    <nav id="navMenu">
+      <input type="text" id="searchInput" placeholder="Rechercher..." aria-label="Recherche">
+      <a href="./home.html" class="active">Accueil</a>
+      <a href="./about.html">À propos</a>
+      <a href="./products.html">Produits</a>
+            <a href="./contact.html">Contact</a>
+      <div class="nav-icons">
+        <a href="./products.html" class="icon-link" aria-label="Produits"><i class="fa-solid fa-bag-shopping"></i></a>
+        <a href="./contact.html" class="icon-link" aria-label="Contact"><i class="fa-regular fa-envelope"></i></a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO – centré -->
+  <section class="hero" id="home">
+    <!-- Section d'accueil principale -->
+    <div class="hero-content fade-in">
+      <p class="hero-eyebrow">Dupes Premium &nbsp;·&nbsp; Soins Corps &nbsp;·&nbsp; Tunisie</p>
+      <h1>Le luxe,<br><em>à votre portée.</em></h1>
+      <p class="hero-subtitle">Parfums inspirés des grandes maisons, lotions et gommages corps—crafted to make you feel extraordinary, every day.<br><b>Élégance</b>, <i>douceur</i> et <u>tenue</u> au quotidien.</p>
+      <div class="hero-actions">
+        <a href="./products.html" class="btn">Découvrir la collection</a>
+        <a href="./about.html" class="btn ">Notre histoire</a>
+      </div>
+    </div>
+    <div class="hero-scroll">Défiler <i class="fa-solid fa-chevron-down"></i></div>
+  </section>
+
+  <!-- BENEFITS -->
+  <section class="benefits">
+    <div class="container">
+      <span class="section-label">Pourquoi nous choisir</span>
+      <h2 class="section-title fade-in">L'Aphrodite différence</h2>
+      <p class="section-subtitle">Quatre raisons de nous faire confiance</p>
+      <div class="benefits-grid">
+        <div class="benefit-card fade-in">
+          <i class="fa-solid fa-spray-can-sparkles"></i>
+          <h3>Longue tenue</h3>
+          <p>Des notes équilibrées conçues pour vous accompagner toute la journée.</p>
+        </div>
+        <div class="benefit-card fade-in delay-1">
+          <i class="fa-solid fa-gem"></i>
+          <h3>Dupes de luxe</h3>
+          <p>L'essence des grandes maisons — sans le prix des grandes maisons.</p>
+        </div>
+        <div class="benefit-card fade-in delay-2">
+          <i class="fa-solid fa-hand-holding-heart"></i>
+          <h3>Soins doux</h3>
+          <p>Formules corps pensées pour nourrir, adoucir et envelopper votre peau.</p>
+        </div>
+        <div class="benefit-card fade-in delay-3">
+          <i class="fa-solid fa-truck-fast"></i>
+          <h3>Livraison rapide</h3>
+          <p>Partout en Tunisie, en 24 à 48 heures ouvrables.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PRODUCTS -->
+  <section class="featured-products">
+    <div class="container">
+      <span class="section-label">Sélection</span>
+      <h2 class="section-title fade-in">Nos bestsellers</h2>
+      <p class="section-subtitle">Les produits les plus aimés par notre communauté</p>
+      <div class="featured-grid">
+
+        <div class="product-card fade-in delay-3" data-category="perfumes" onclick="goToDetail('Aqua d\'Eros','Accord aquatique boisé, inspiré d\'Acqua di Gio — frais, masculin, signature.','48','79c5da9c-2e37-4224-8905-4d4f4f961f15.jpeg','perfumes','',['Notes aquatiques & boisées','Tenue longue durée','Sans parabènes','Inspiré Acqua di Gio'])">
+          <div class="product-badge">Bestseller</div>
+          <img src="./p4.png" alt="Aqua d'Eros" loading="lazy">
+          <div class="product-info">
+            <h3 class="product-title">Aqua d'Eros</h3>
+            <p class="product-desc">Aquatique & boisé — notre version d'Acqua di Gio.</p>
+            <div class="product-footer">
+              <div class="price">48</div>
+             <button class="add-to-cart" onclick="event.stopPropagation()">Ajouter</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card fade-in delay-2" data-category="lotions"
+      onclick="goToDetail('Lait Corps Coco & Jasmin','Lait corps léger au lait de coco et fleurs de jasmin — effet peau soyeuse instantané.','33','hayaaha.webp','lotions','',['Lait de coco nourrissant','Fleurs de jasmin','Absorption rapide','Parfum subtil et frais'])">
+      <div class="product-badge new-badge">Nouveau</div><img src="./L3.png" alt="Lait Coco Jasmin" loading="lazy">
+      <div class="product-info">
+        <h3 class="product-title">Lait Corps Coco & Jasmin</h3>
+        <p class="product-desc">Lait de coco & jasmin — légèreté et douceur instantanée.</p>
+        <div class="product-footer">
+          <div class="price">33</div>
+          <button class="add-to-cart" onclick="event.stopPropagation()">Ajouter</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card fade-in delay-2" data-category="scrubs"
+    onclick="goToDetail(
+      'Gommage Fruits Rouges',
+      'Gommage exfoliant aux extraits de fraise et framboise — éclat naturel et parfum gourmand.',
+      '38',
+      'gommage-fruits.jpg',
+      'scrubs',
+      '',
+      [
+        'Extraits de fruits rouges',
+        'Peau lumineuse',
+        'Gommage naturel',
+        'Parfum gourmand'
+      ])">
+
+    <img src="./g3.png" alt="Gommage Fruits Rouges" loading="lazy">
+
+    <div class="product-info">
+
+      <h3 class="product-title">
+        Gommage Fruits Rouges
+      </h3>
+
+      <p class="product-desc">
+        Fraise & framboise — éclat naturel et peau douce.
+      </p>
+
+      <div class="product-footer">
+
+        <div class="price">
+          38
+        </div>
+
+        <button class="add-to-cart" onclick="event.stopPropagation()">
+          Ajouter
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+      </div>
+      <div style="text-align:center;margin-top:3rem;">
+        <a href="./products.html" class="btn btn-outline-dark">Voir tous les produits</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS – centrées -->
+  <section class="reviews-preview">
+    <div class="container">
+      <div style="text-align:center;margin-bottom:3rem;">
+        <span class="section-label">Avis clients</span>
+        <h2 class="section-title fade-in">Ce qu'elles disent</h2>
+        <p class="section-subtitle">Des vraies clientes, des vraies expériences</p>
+      </div>
+      <div class="reviews-grid">
+        <article class="review-card fade-in">
+          <div class="stars">★★★★★</div>
+          <p>"Ça sent vraiment cher et ça tient toute la journée. Je suis complètement bluffée !"</p>
+          <span class="reviewer">— Salma, Tunis</span>
+        </article>
+        <article class="review-card fade-in delay-1">
+          <div class="stars">★★★★★</div>
+          <p>"La lotion est ultra douce, le parfum est parfait — pas trop fort, juste comme il faut."</p>
+          <span class="reviewer">— Inès, Sfax</span>
+        </article>
+        <article class="review-card fade-in delay-2">
+          <div class="stars">★★★★★</div>
+          <p>"Meilleur rapport qualité-prix que j'ai trouvé. Le packaging est soigné et le produit feel premium."</p>
+          <span class="reviewer">— Yassine, Sousse</span>
+        </article>
+      </div>
+      <div style="text-align:center;margin-top:2.5rem;">
+        <a href="./reviews.html" class="text-link">Lire tous les avis <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter-inner fade-in">
+        <div>
+          <h2>Restez dans la boucle</h2>
+          <h5 class="micro-heading">Offres privées & conseils beauté</h5>
+          <p>Nouveautés, bestsellers et offres exclusives — directement dans votre boîte mail.</p>
+          <h6 class="micro-note">Des nouvelles choisies avec soin, jamais de spam.</h6>
+        </div>
+        <form class="newsletter-form" onsubmit="event.preventDefault();this.innerHTML='<p style=\'color:#fff;font-weight:500;\'>✓ Merci pour votre inscription !</p>'">
+          <input type="email" placeholder="Votre e-mail" required>
+          <button class="btn" type="submit">S'inscrire</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+
+
+<script>
+function goToDetail(name, desc, price, image, category, badge, highlights) {
+  sessionStorage.setItem('product', JSON.stringify({name, desc, price, image, category, badge, highlights}));
+  window.location.href = './product-detail.html';
+}
+</script>
+<script src="./aphro.js"></script>
+<div id="footer"></div>
+
+<script>
+fetch("footer.html")
+.then(res => res.text())
+.then(data => {
+document.getElementById("footer").innerHTML = data;
+});
+</script>
+</body>
+
+</html>

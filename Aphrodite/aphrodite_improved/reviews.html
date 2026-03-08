@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reviews</title>
+    <link rel="stylesheet" href="./aphro.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <img class="ameni" src="./image.png" width="80px"> </img>
+                <span>Aphrodite Cosmetique</span>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav id="navMenu">
+                <a href="./home.html">Home</a>
+                <a href="./about.html">About</a>
+                <a href="./products.html">Products</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+      <!-- reviews Section -->
+      <section class="testimonials" id="testimonials">
+        <h2 class="section-title fade-in">What Our Customers Say</h2>
+        <h5 class="micro-heading" style="text-align:center;">Real voices from our community</h5>
+        <center class="signature-line">Soft textures, memorable scents and delightful rituals.</center>
+        <div class="testimonial-container">
+            <div class="testimonial-card fade-in delay-1">
+                <div class="testimonial-text">
+                    <p>I was skeptical about perfume dupes at first, but Girly Cosmetics completely changed my mind! Their version of my favorite luxury perfume is spot on and lasts just as long.</p>
+                </div>
+                <div class="testimonial-author">
+                    <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Customer" class="author-img">
+                    <div class="author-info">
+                        <h4>Sarah M.</h4>
+                        <p>Tunis</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card fade-in delay-2">
+                <div class="testimonial-text">
+                    <p>The body scrub is heavenly! It leaves my skin so soft and the scent lingers all day. I've already ordered three more jars for me and my sisters.</p>
+                </div>
+                <div class="testimonial-author">
+                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Customer" class="author-img">
+                    <div class="author-info">
+                        <h4>Amira K.</h4>
+                        <p>Sousse</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card fade-in delay-3">
+                <div class="testimonial-text">
+                    <p>Delivery was super fast and the packaging was beautiful. The lotion absorbs quickly without feeling greasy and the scent is perfect - not too strong but definitely noticeable.</p>
+                </div>
+                <div class="testimonial-author">
+                    <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Customer" class="author-img">
+                    <div class="author-info">
+                        <h4>Leila B.</h4>
+                        <p>Sfax</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div id="footer"></div>
+
+<script>
+fetch("footer.html")
+.then(res => res.text())
+.then(data => {
+document.getElementById("footer").innerHTML = data;
+});
+</script>
+</body>
+
+</html>
