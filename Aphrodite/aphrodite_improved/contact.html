@@ -19,7 +19,7 @@
       <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation">
         <i class="fas fa-bars"></i>
       </button>
-      <!-- Added id so your toggle JS (if any) can target it -->
+    
       <nav id="navMenu">
         <input type="text" id="searchInput" placeholder="Search products..." aria-label="Search" />
         <a href="./home.html">Home</a>
@@ -77,17 +77,17 @@
         <div class="contact-form">
           <h3>Send Us a Message</h3>
 
-          <!-- IMPORTANT: Replace action with your Formspree endpoint -->
+          
           <form id="contactForm" action="https://formspree.io/f/YOUR-ENDPOINT-HERE" method="POST">
             <input type="text" name="name" placeholder="Your Name" required />
             <input type="email" name="email" placeholder="Your Email" required />
             <input type="text" name="subject" placeholder="Subject" />
             <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
 
-            <!-- Honeypot to reduce spam (hidden from real users) -->
+            
             <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
 
-            <!-- Optional: customize the subject line you receive -->
+            
             <input type="hidden" name="_subject" value="New message from Aphrodite Cosmetique" />
 
             <button type="submit" class="btn">Send Message</button>
@@ -100,14 +100,14 @@
   </main>
 
   <script>
-    // Submit to Formspree and show a message without leaving the page
+    
     document.getElementById("contactForm").addEventListener("submit", async function (e) {
       e.preventDefault();
       const form = e.target;
       const responseEl = document.getElementById("formResponse");
       const formData = new FormData(form);
 
-      // Optional: disable button while sending
+      
       const btn = form.querySelector('button[type="submit"]');
       btn.disabled = true;
       responseEl.textContent = "Sending...";

@@ -1,11 +1,6 @@
-/* ─────────────────────────────
-   FONTS
-───────────────────────────── */
+
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap');
 
-/* ─────────────────────────────
-   VARIABLES
-───────────────────────────── */
 :root {
     --primary: #c9a98a;
     --primary-light: #e8d5c0;
@@ -24,9 +19,7 @@
     --radius-sm: 10px;
 }
 
-/* ─────────────────────────────
-   RESET
-───────────────────────────── */
+
 *,
 *::before,
 *::after {
@@ -84,9 +77,7 @@ a {
     text-decoration: none;
 }
 
-/* ─────────────────────────────
-   HEADER / NAVBAR
-───────────────────────────── */
+
 header {
     background: #111;
     border-bottom: 1px solid #333;
@@ -151,7 +142,6 @@ nav a.active {
     border-bottom-color: #ffffff;
 }
 
-/* Search */
 #searchInput {
     width: min(200px, 55vw);
     padding: 0.48rem 1rem;
@@ -223,9 +213,7 @@ nav.show {
     gap: 1rem;
 }
 
-/* ─────────────────────────────
-   BUTTONS
-───────────────────────────── */
+
 .btn {
     display: inline-block;
     background: var(--accent);
@@ -276,9 +264,7 @@ nav.show {
     color: var(--white);
 }
 
-/* ─────────────────────────────
-   UTILITIES
-───────────────────────────── */
+
 .container {
     max-width: 1200px;
     margin: 0 auto;
@@ -315,9 +301,7 @@ nav.show {
   text-align: center;
 }
 
-/* ─────────────────────────────
-   HERO
-───────────────────────────── */
+
 .hero {
     position: relative;
     height: 94vh;
@@ -337,7 +321,7 @@ nav.show {
     content: '';
     position: absolute;
     inset: 0;
-    background: rgba(0,0,0,0.35); /* adjust darkness */
+    background: rgba(0,0,0,0.35);
     z-index: -1;
 }
 
@@ -418,9 +402,7 @@ nav.show {
     }
 }
 
-/* ─────────────────────────────
-   BENEFITS
-───────────────────────────── */
+
 .benefits {
     padding: 6rem 0;
     background: var(--bg);
@@ -466,9 +448,7 @@ nav.show {
     font-size: 0.9rem;
 }
 
-/* ─────────────────────────────
-   FEATURED PRODUCTS
-───────────────────────────── */
+
 .featured-products {
     padding: 6rem 0;
     background: var(--blush);
@@ -481,9 +461,7 @@ nav.show {
     margin-top: 3rem;
 }
 
-/* ─────────────────────────────
-   PRODUCT CARDS
-───────────────────────────── */
+
 .product-card {
     background: var(--white);
     border-radius: var(--radius);
@@ -602,9 +580,7 @@ nav.show {
     box-shadow: 0 6px 16px var(--shadow-deep);
 }
 
-/* ─────────────────────────────
-   PRODUCTS PAGE
-───────────────────────────── */
+
 .products-page{
   padding: 4rem 2rem 6rem;
   max-width: 1200px;
@@ -698,9 +674,7 @@ nav.show {
     text-align: center;
 }
 
-/* ─────────────────────────────
-   PRODUCT DETAIL PAGE
-───────────────────────────── */
+
 .detail-page {
     max-width: 1200px;
     margin: 3rem auto;
@@ -997,7 +971,7 @@ nav.show {
     gap: 0.4rem;
 }
 
-/* Tabs */
+
 .detail-tabs {
     margin-top: 2.5rem;
 }
@@ -1054,7 +1028,7 @@ nav.show {
     margin-top: 0.5rem;
 }
 
-/* Review items in tab */
+
 .review-item {
     padding: 1rem 0;
     border-bottom: 1px solid var(--border);
@@ -1083,7 +1057,7 @@ nav.show {
     margin-top: 0.2rem;
 }
 
-/* Related products */
+
 .related-section {
     margin-top: 4rem;
 }
@@ -1100,9 +1074,7 @@ nav.show {
     gap: 1.5rem;
 }
 
-/* ─────────────────────────────
-   REVIEWS SECTION
-───────────────────────────── */
+
 .reviews-preview {
     padding: 6rem 0;
     background: var(--white);
@@ -1171,9 +1143,7 @@ nav.show {
     color: var(--accent);
 }
 
-/* ─────────────────────────────
-   NEWSLETTER
-───────────────────────────── */
+
 .newsletter {
     padding: 5rem 0;
     background: var(--blush);
@@ -1241,9 +1211,6 @@ nav.show {
     border-color: var(--blush);
 }
 
-/* ─────────────────────────────
-   ABOUT
-───────────────────────────── */
 .about-hero {
     display: grid;
     grid-template-columns: 1.1fr 0.9fr;
@@ -1521,9 +1488,7 @@ nav.show {
     flex-wrap: wrap;
 }
 
-/* ─────────────────────────────
-   CONTACT
-───────────────────────────── */
+
 .contact-section {
     padding: 5rem 2rem;
     background: var(--bg);
@@ -1628,9 +1593,6 @@ nav.show {
     font-size: 0.9rem;
 }
 
-/* ─────────────────────────────
-   FOOTER
-───────────────────────────── */
 footer {
     background: #5c3928;
     color: #ffffff;
@@ -1715,9 +1677,6 @@ footer a:hover {
     letter-spacing: 0.06em;
 }
 
-/* ─────────────────────────────
-   ANIMATIONS
-───────────────────────────── */
 @keyframes fadeInUp {
     from {
         opacity: 0;
@@ -1746,9 +1705,6 @@ footer a:hover {
     animation-delay: 0.45s;
 }
 
-/* ─────────────────────────────
-   COURSE ELEMENTS PAGE
-───────────────────────────── */
 .course-page {
     padding-bottom: 4rem;
 }
@@ -1914,7 +1870,7 @@ footer a:hover {
     color: var(--accent);
 }
 
-/* Integrated course elements */
+
 .micro-heading{
   margin: 0.45rem auto 0.6rem auto;
   color: var(--accent);
@@ -1997,9 +1953,7 @@ footer a:hover {
     margin-right:auto;
 }
 
-/* ─────────────────────────────
-   RESPONSIVE
-───────────────────────────── */
+
 @media (max-width: 1024px) {
     .detail-main {
         grid-template-columns: 1fr;

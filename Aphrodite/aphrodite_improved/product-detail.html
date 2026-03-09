@@ -35,7 +35,7 @@
 <main>
 <div class="detail-page">
 
-  <!-- BREADCRUMB -->
+
   <nav class="detail-breadcrumb" aria-label="Fil d'ariane">
     <a href="./home.html">Accueil</a>
     <i class="fa-solid fa-chevron-right" style="font-size:.65rem;"></i>
@@ -44,16 +44,16 @@
     <span id="breadcrumb-name">Chargement...</span>
   </nav>
 
-  <!-- MAIN DETAIL -->
+
   <div class="detail-main">
 
-    <!-- GALLERY -->
+ 
     <div class="detail-gallery">
       <img id="main-img" class="main-img" src="" alt="Produit" />
       <div class="detail-thumbnails" id="thumbnails"></div>
     </div>
 
-    <!-- INFO -->
+  
     <div class="detail-info">
       <div id="badge-wrap"></div>
       <h1 id="detail-name">Chargement...</h1>
@@ -75,7 +75,7 @@
         <span class="detail-price" id="detail-price">—</span>
       </div>
 
-      <!-- SIZE -->
+     
       <div class="detail-options">
         <label>Choisir la contenance</label>
         <div class="size-btns" id="size-btns">
@@ -85,7 +85,7 @@
         </div>
       </div>
 
-      <!-- QUANTITY -->
+    
       <div class="qty-row">
         <label>Quantité</label>
         <div class="qty-control">
@@ -95,7 +95,7 @@
         </div>
       </div>
 
-      <!-- CTA -->
+     
       <div class="detail-cta">
         <button class="btn" id="add-cart-btn">
           <i class="fa-solid fa-bag-shopping"></i>&nbsp; Ajouter au panier
@@ -109,7 +109,6 @@
         <i class="fa-solid fa-circle-check"></i> En stock · Expédié sous 24h
       </p>
 
-      <!-- TABS -->
       <div class="detail-tabs">
         <div class="tab-nav">
           <button class="tab-btn active" data-tab="tab-details">Détails</button>
@@ -156,7 +155,7 @@
     </div>
   </div>
 
-  <!-- RELATED PRODUCTS -->
+ 
   <section class="related-section">
     <h2 class="section-title" style="text-align:left;font-size:2rem;margin-bottom:2rem;">Vous aimerez aussi</h2>
     <div class="related-grid" id="related-grid"></div>
@@ -165,50 +164,19 @@
 </div>
 </main>
 
-<footer>
-  <div class="footer-container">
-    <div class="footer-col">
-      <h3>Aphrodite Cosmetics</h3>
-      <p>Parfums et soins corps de luxe, fabriqués avec amour en Tunisie.</p>
-      <div class="footer-social">
-        <a href="#"><i class="fab fa-facebook-f"></i></a>
-        <a href="#"><i class="fab fa-instagram"></i></a>
-        <a href="#"><i class="fab fa-whatsapp"></i></a>
-      </div>
-    </div>
-    <div class="footer-col">
-      <h3>Navigation</h3>
-      <ul>
-        <li><a href="./home.html">Accueil</a></li>
-        <li><a href="./products.html">Produits</a></li>
-        <li><a href="./about.html">À propos</a></li>
-                <li><a href="./contact.html">Contact</a></li>
-      </ul>
-    </div>
-    <div class="footer-col">
-      <h3>Service client</h3>
-      <ul>
-        <li><a href="#">FAQ</a></li>
-        <li><a href="#">Politique de retour</a></li>
-        <li><a href="#">Confidentialité</a></li>
-      </ul>
-    </div>
-  </div>
-  <div class="copyright">&copy; 2025 Aphrodite Cosmetics. Tous droits réservés.</div>
-</footer>
+
 
 <script>
-// All products for "related" section
 const ALL_PRODUCTS = [
-  {name:'Mystéria Nuit Ombrée', desc:"Notre version du Baccarat Rouge — accord ambré floral.", price:'45', image:'2f515a95-7c86-4836-ab8c-45a2fcf48412.jpeg', category:'perfumes', badge:'bestseller', highlights:['Tenue longue durée','Sans parabènes','Testé dermatologiquement','Inspiré Baccarat Rouge 540']},
-  {name:'Black Orchid Dupe', desc:"Truffe noire, orchidée & épices.", price:'50', image:'3d23ac1a-73a3-4fb9-8ae2-2ea89f6f9294.jpeg', category:'perfumes', badge:'new', highlights:['Accord boisé & épicé','Tenue 8-10h','Sans parabènes','Inspiré Tom Ford']},
-  {name:'Rosée Céleste', desc:"Floral frais — inspiré de Chanel Chance.", price:'42', image:'574e2e02-4aaa-40f0-aec4-9382f5f0e3de.jpeg', category:'perfumes', badge:'', highlights:['Notes florales','Tenue modérée','Sans parabènes','Inspiré Chanel']},
-  {name:"Aqua d'Eros", desc:"Aquatique & boisé — inspiré d'Acqua di Gio.", price:'48', image:'79c5da9c-2e37-4224-8905-4d4f4f961f15.jpeg', category:'perfumes', badge:'', highlights:['Notes aquatiques','Tenue longue','Sans parabènes','Inspiré Acqua di Gio']},
-  {name:'Lotion Corps Vanille', desc:"Beurre de karité & vanille — hydratation 24h.", price:'35', image:'79ba0cb4-df7b-4615-b9c4-ae88e00488a0.jpeg', category:'lotions', badge:'', highlights:['Hydratation 24h','Beurre de karité','Sans parabènes','Texture fondante']},
-  {name:'Lotion Corps Rose', desc:"Huile d'argan & rose — peau lumineuse.", price:'38', image:'7f619d3c-f9d5-48a5-a369-6450970fbb46.jpeg', category:'lotions', badge:'', highlights:["Huile d'argan","Extrait de rose","Peau lumineuse","Absorbe vite"]},
-  {name:'Lait Corps Coco & Jasmin', desc:"Lait de coco & jasmin — légèreté et douceur.", price:'33', image:'hayaaha.webp', category:'lotions', badge:'', highlights:['Lait de coco','Fleurs de jasmin','Absorption rapide','Parfum frais']},
-  {name:'Gommage Corps Café', desc:"Marc de café & huile de coco — peau de velours.", price:'40', image:'lala.webp', category:'scrubs', badge:'', highlights:['Marc de café','Huile de coco','Élimine cellules mortes','Peau lisse']},
-  {name:'Gommage Sucre & Miel', desc:"Sucre brun & miel — exfoliation douce.", price:'36', image:'AdobeStock_386316827.webp', category:'scrubs', badge:'', highlights:['Sucre brun','Miel nourrissant','Peau sensible OK','Hydrate en exfoliant']},
+  {name:'Mystéria Nuit Ombrée', desc:"Notre version du Baccarat Rouge — accord ambré floral.", price:'45', image:'p1.png', category:'perfumes', badge:'bestseller', highlights:['Tenue longue durée','Sans parabènes','Testé dermatologiquement','Inspiré Baccarat Rouge 540']},
+  {name:'Black Orchid Dupe', desc:"Truffe noire, orchidée & épices.", price:'50', image:'p2.png', category:'perfumes', badge:'new', highlights:['Accord boisé & épicé','Tenue 8-10h','Sans parabènes','Inspiré Tom Ford']},
+  {name:'Rosée Céleste', desc:"Floral frais — inspiré de Chanel Chance.", price:'42', image:'p3.png', category:'perfumes', badge:'', highlights:['Notes florales','Tenue modérée','Sans parabènes','Inspiré Chanel']},
+  {name:"Aqua d'Eros", desc:"Aquatique & boisé — inspiré d'Acqua di Gio.", price:'48', image:'p4.png', category:'perfumes', badge:'', highlights:['Notes aquatiques','Tenue longue','Sans parabènes','Inspiré Acqua di Gio']},
+  {name:'Lotion Corps Vanille', desc:"Beurre de karité & vanille — hydratation 24h.", price:'35', image:'L1.png', category:'lotions', badge:'', highlights:['Hydratation 24h','Beurre de karité','Sans parabènes','Texture fondante']},
+  {name:'Lotion Corps Rose', desc:"Huile d'argan & rose — peau lumineuse.", price:'38', image:'L2.png', category:'lotions', badge:'', highlights:["Huile d'argan","Extrait de rose","Peau lumineuse","Absorbe vite"]},
+  {name:'Lait Corps Coco & Jasmin', desc:"Lait de coco & jasmin — légèreté et douceur.", price:'33', image:'L3.png', category:'lotions', badge:'', highlights:['Lait de coco','Fleurs de jasmin','Absorption rapide','Parfum frais']},
+  {name:'Gommage Corps Café', desc:"Marc de café & huile de coco — peau de velours.", price:'40', image:'L4.png', category:'scrubs', badge:'', highlights:['Marc de café','Huile de coco','Élimine cellules mortes','Peau lisse']},
+  {name:'Gommage Sucre & Miel', desc:"Sucre brun & miel — exfoliation douce.", price:'36', image:'g1.png', category:'scrubs', badge:'', highlights:['Sucre brun','Miel nourrissant','Peau sensible OK','Hydrate en exfoliant']},
 ];
 
 function goToDetail(name, desc, price, image, category, badge, highlights) {
@@ -218,7 +186,6 @@ function goToDetail(name, desc, price, image, category, badge, highlights) {
 
 document.addEventListener('DOMContentLoaded', () => {
 
-  // Load product
   const p = JSON.parse(sessionStorage.getItem('product')) || ALL_PRODUCTS[0];
   document.title = p.name + ' – Aphrodite Cosmetics';
   document.getElementById('breadcrumb-name').textContent = p.name;
@@ -226,16 +193,15 @@ document.addEventListener('DOMContentLoaded', () => {
   document.getElementById('detail-desc').textContent = p.desc;
   document.getElementById('detail-price').textContent = p.price;
 
-  // SKU
+
   const skuMap = {'perfumes':'APH-P','lotions':'APH-L','scrubs':'APH-S'};
   document.getElementById('detail-sku').textContent = 'SKU: #' + (skuMap[p.category]||'APH') + '-' + Math.floor(Math.random()*900+100);
 
-  // Main image
   const mainImg = document.getElementById('main-img');
   mainImg.src = p.image;
   mainImg.alt = p.name;
 
-  // Thumbnails (same img + placeholders)
+
   const thumbs = document.getElementById('thumbnails');
   const allImgs = [p.image, ...ALL_PRODUCTS.filter(x=>x.category===p.category&&x.image!==p.image).slice(0,3).map(x=>x.image)];
   allImgs.forEach((src, i) => {
@@ -251,7 +217,7 @@ document.addEventListener('DOMContentLoaded', () => {
     thumbs.appendChild(img);
   });
 
-  // Badge
+ 
   if (p.badge) {
     const bw = document.getElementById('badge-wrap');
     const b = document.createElement('div');
@@ -260,7 +226,7 @@ document.addEventListener('DOMContentLoaded', () => {
     bw.appendChild(b);
   }
 
-  // Highlights
+
   const hl = document.getElementById('detail-highlights');
   const icons = ['fa-check','fa-flask','fa-leaf','fa-star','fa-shield-halved','fa-hand-sparkles'];
   (p.highlights||[]).forEach((h, i) => {
@@ -269,12 +235,12 @@ document.addEventListener('DOMContentLoaded', () => {
     hl.appendChild(li);
   });
 
-  // Qty control
+l
   let qty = 1;
   document.getElementById('qty-minus').addEventListener('click', ()=>{ if(qty>1){qty--;document.getElementById('qty-val').textContent=qty;} });
   document.getElementById('qty-plus').addEventListener('click', ()=>{ qty++;document.getElementById('qty-val').textContent=qty; });
 
-  // Size buttons
+
   document.querySelectorAll('.size-btn').forEach(btn => {
     btn.addEventListener('click', function(){
       document.querySelectorAll('.size-btn').forEach(b=>b.classList.remove('active'));
@@ -282,7 +248,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // Add to cart
+
   const cartBtn = document.getElementById('add-cart-btn');
   cartBtn.addEventListener('click', () => {
     cartBtn.innerHTML = '<i class="fa-solid fa-check"></i>&nbsp; Ajouté !';
@@ -295,7 +261,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }, 2000);
   });
 
-  // Wishlist
+
   const wishBtn = document.getElementById('wishlist-btn');
   wishBtn.addEventListener('click', () => {
     const icon = wishBtn.querySelector('i');
@@ -305,7 +271,7 @@ document.addEventListener('DOMContentLoaded', () => {
     wishBtn.style.borderColor = icon.classList.contains('fa-solid') ? 'var(--rose)' : '';
   });
 
-  // Tabs
+
   document.querySelectorAll('.tab-btn').forEach(btn => {
     btn.addEventListener('click', function(){
       document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
@@ -315,7 +281,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // Related products (exclude current)
+
   const related = ALL_PRODUCTS.filter(x => x.name !== p.name).sort(()=>Math.random()-.5).slice(0,4);
   const grid = document.getElementById('related-grid');
   related.forEach(r => {
@@ -336,15 +302,13 @@ document.addEventListener('DOMContentLoaded', () => {
     grid.appendChild(card);
   });
 
-  // Transition on main img
   mainImg.style.transition = 'opacity .2s';
 
-  // Mobile menu
   const btn = document.getElementById('mobileMenuBtn');
   const nav = document.getElementById('navMenu');
   if (btn && nav) btn.addEventListener('click', () => { nav.classList.toggle('show'); });
 
-  // Fade-in observer
+
   document.querySelectorAll('.fade-in').forEach(el => {
     const obs = new IntersectionObserver(entries => {
       entries.forEach(e => { if(e.isIntersecting){e.target.style.opacity='1';e.target.style.transform='translateY(0)';obs.unobserve(e.target);} });
@@ -352,7 +316,7 @@ document.addEventListener('DOMContentLoaded', () => {
     obs.observe(el);
   });
 
-  // Add to cart in related
+  
   document.addEventListener('click', e => {
     if(e.target.classList.contains('add-to-cart')){
       const b = e.target;
